@@ -149,6 +149,18 @@
     "weight": "400",
     "style": "normal"
    }
+  ],
+  "Rethink Sans": [
+   {
+    "file": "_shared/fonts/sans_serif/rethinksans/RethinkSans[wght].ttf",
+    "weight": "400 800",
+    "style": "normal"
+   },
+   {
+    "file": "_shared/fonts/sans_serif/rethinksans/RethinkSans-Italic[wght].ttf",
+    "weight": "400 800",
+    "style": "italic"
+   }
   ]
  }
 }

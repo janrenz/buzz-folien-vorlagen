@@ -11,10 +11,14 @@
 | `_shared/images/` | Platzhalterbilder |
 | `_shared/fonts/` | Schriften der Vorlagen |
 
-Vorlagen: `general`, `modern`, `executive`. Eine UDS-Vorlage folgt.
+Vorlagen: `general`, `modern`, `executive`, `fwu`. Eine UDS-Vorlage folgt.
+
+`fwu/template.json` wird mit `python3 scripts/fwu.py` erzeugt (FWU-Corporate-Design nach dem Master aus
+[FWU-DE/claude-skills](https://github.com/FWU-DE/claude-skills), `fwu-design`): Rethink Sans, Orange #FE7235, Peach,
+gepunktetes Raster, 14 Layouts. Logo und 75-Jahre-Zeichen in `fwu/static/` sind Marken des FWU.
 
 ## Herkunft und Lizenz
 
 Vorlagen, Icons und Platzhalter stammen aus [Presenton](https://github.com/presenton/presenton) (Apache 2.0,
-siehe `LICENSE-presenton` und `NOTICE-presenton`), Commit d4b7a80. Die Schriften stehen unter der SIL Open Font
+siehe `LICENSE-presenton` und `NOTICE-presenton`), Commit d4b7a80. Die Schriften (auch Rethink Sans) stehen unter der SIL Open Font
 License ihrer Autor:innen.
