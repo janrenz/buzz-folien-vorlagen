@@ -223,13 +223,13 @@ LAYOUTS += [
              "series": [{"name": "Reihe A", "values": [2, 5, 9, 14, 20, 31, 24]}, {"name": "Reihe B", "values": [1, 3, 5, 6, 5, 8, 7]}],
              "decorative": False, "name": "diagramm"}])]},
     {"id": "abschluss", "description": "Abschlussfolie orange mit FWU-Logo, Dank, Rückfrage und Absenderadresse.", "components": [
-        comp("hintergrund", "Orange Fläche mit Raster.", [rect(0, 0, W, H, ORANGE), dotted(0, 148, W, 148, PEACH), dotted(1000, 0, 1000, H, PEACH),
-                                                          image(1095, 40, 113, 113, "/static/fwu-logo-hell.svg", name="fwu_logo")]),
+        comp("hintergrund", "Orange Fläche mit Raster.", [rect(0, 0, W, H, ORANGE), dotted(0, 222, W, 222, PEACH), dotted(968, 0, 968, H, PEACH),
+                                                          image(1064, 60, 116, 116, "/static/fwu-logo-hell.svg", name="fwu_logo")]),
         comp("dank", "Dank und Rückfrage.", [
             text(80, 300, 880, 90, "Vielen Dank", 72, PEACH, True, "dank", lh=1.0, max_length=30),
             text(80, 400, 880, 60, "Fragen?", 36, PEACH, False, "rueckfrage", max_length=60)]),
         comp("absender", "Absenderadresse unten rechts.", [
-            text(1030, 540, 230, 140, "FWU Institut für Film und Bild\nin Wissenschaft und Unterricht\ngemeinnützige GmbH\nBavariafilmplatz 3 | 82031 Grünwald\n\nfwu.de", 11, PEACH, False, "adresse", lh=1.4, max_length=240)]),
+            text(1014, 540, 240, 140, "FWU Institut für Film und Bild\nin Wissenschaft und Unterricht\ngemeinnützige GmbH\nBavariafilmplatz 3 | 82031 Grünwald\n\nfwu.de", 11, PEACH, False, "adresse", lh=1.4, max_length=240)]),
     ]},
 ]
 
