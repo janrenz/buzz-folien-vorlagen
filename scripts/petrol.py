@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Erzeugt petrol/template.json: ruhiges Petrol-Design als Presenton-Template-V2 (1280x720).
 
-Gestaltung: Arial, Dunkelpetrol #13262D/#142A30, Teal #1B6467, Fließtext #364F56, Mint #EDF4F2/#C6DCD9.
+Gestaltung: Source Sans 3 (SIL OFL), Dunkelpetrol #13262D/#142A30, Teal #1B6467, Fließtext #364F56, Mint #EDF4F2/#C6DCD9.
 Kleine Überzeile in Versalien über einem großen Titel, Logo-Feld oben rechts, Seitenzahl unten rechts.
 Das Logo ist ein Bildfeld (logo): Jeder Foliensatz setzt sein eigenes Logo per Adresse, die Vorlage enthält keins.
 Aufruf: python3 scripts/petrol.py  (schreibt petrol/template.json)
@@ -11,7 +11,7 @@ from pathlib import Path
 
 INK, BODY, TEAL, DARK = "#13262D", "#364F56", "#1B6467", "#142A30"
 MINT, MINT_BG, LINE, AQUA, OFFWHITE, WHITE = "#C6DCD9", "#EDF4F2", "#D1DFDB", "#A1D7D1", "#FFFDFC", "#FFFFFF"
-FONT = "Arial"
+FONT = "Source Sans 3"
 W, H = 1280, 720
 X, CW = 80, 1120  # linker Rand, Inhaltsbreite
 BLANK = "/static/blank.png"  # transparentes Platzhalterbild für das Logo-Feld
@@ -200,16 +200,40 @@ L.append({"id": "abschluss", "description": "Abschluss auf Mint: großer Titel, 
         text(662, 417, 540, 115, "Zwei, drei Zeilen Frage oder Angebot.", 25, INK, False, "rechts_text", lh=1.2, max_length=110),
         note("Hinweis in einer Zeile.", BODY, False, 20)])]})
 
+# Verbundene Felder: vier überlappende Kreise rechts, Erläuterungen links, dunkel.
+def circle(cx, cy, d, color, opacity):
+    r = d / 2
+    return {"type": "vector", "shape": "ellipse", "fill": {"color": color, "opacity": opacity},
+            "points": [{"x": cx, "y": cy - r}, {"x": cx + r, "y": cy}, {"x": cx, "y": cy + r}, {"x": cx - r, "y": cy}], "closed": True}
+
+
+CIRC = [(820, 290, TEAL), (990, 290, "#2E8A8C"), (820, 460, "#2E8A8C"), (990, 460, TEAL)]
+venn = [circle(cx, cy, 250, c, 0.55) for cx, cy, c in CIRC] + [circle(905, 375, 124, DARK, 0.9)]
+labels = []
+for i, (cx, cy, _) in enumerate(CIRC):
+    lx = cx + (-52 if cx < 900 else 52) - 70
+    ly = cy + (-52 if cy < 400 else 52) - 24
+    labels.append(text(lx, ly, 140, 48, f"Feld {i + 1}", 19, OFFWHITE, True, f"kreis_{i + 1}", "center", lh=1.1, max_length=26))
+labels.append(text(845, 355, 120, 42, "Kern", 16, AQUA, True, "mitte", "center", lh=1.15, max_length=24))
+left = []
+for i in range(4):
+    y = 200 + i * 100
+    left += [text(X, y, 520, 30, f"Feld {i + 1}", 23, OFFWHITE, True, f"feld_{i + 1}_titel", max_length=38),
+             text(X, y + 34, 520, 56, "Ein Satz zu diesem Feld.", 19, MINT, False, f"feld_{i + 1}_text", lh=1.2, max_length=80)]
+L.append({"id": "verbundene_felder", "description": "Dunkle Folie: vier Felder links erläutert, rechts als vier ineinandergreifende Kreise mit gemeinsamem Kern in der Mitte. Für Themen, die zusammenhängen statt getrennt zu stehen.", "components": frame(DARK, dark=True) + [
+    comp("grafik", "Vier überlappende Kreise mit Kurzbezeichnungen und Mitte.", venn + labels),
+    comp("inhalt", "Überzeile, Titel, vier Felder, Fazit.", head("ÜBERZEILE", "Folientitel", dark=True) + left + [note("Fazit oder Hinweis in einer Zeile.", AQUA)])]})
+
 GRAPH = [TEAL, INK, AQUA, BODY, MINT, "#2E8A8C", "#5C7A80", LINE, DARK, "#8FB3AE"]
 TEMPLATE = {
     "id": "petrol",
     "name": "Petrol",
-    "description": "Ruhiges Hochschul-Design: Arial, Dunkelpetrol, Teal und Mint, Überzeile in Versalien, Logo-Feld oben rechts.",
+    "description": "Ruhiges Hochschul-Design: Source Sans 3, Dunkelpetrol, Teal und Mint, Überzeile in Versalien, Logo-Feld oben rechts.",
     "layouts": L,
-    "fonts": {},
+    "fonts": {FONT: "https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"},
     "theme": {"colors": {"primary": TEAL, "background": WHITE, "card": MINT_BG, "stroke": LINE, "primary_text": INK,
                          "background_text": INK, **{f"graph_{i}": c for i, c in enumerate(GRAPH)}},
-              "fonts": {"textFont": {"name": FONT, "url": ""}}},
+              "fonts": {"textFont": {"name": FONT, "url": "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@200..900&display=swap"}}},
 }
 
 if __name__ == "__main__":
