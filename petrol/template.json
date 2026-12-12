@@ -2759,32 +2759,6 @@
        "closed": true
       },
       {
-       "type": "vector",
-       "shape": "polygon",
-       "fill": {
-        "color": "#FFFFFF"
-       },
-       "points": [
-        {
-         "x": 1038,
-         "y": 29
-        },
-        {
-         "x": 1210,
-         "y": 29
-        },
-        {
-         "x": 1210,
-         "y": 90
-        },
-        {
-         "x": 1038,
-         "y": 90
-        }
-       ],
-       "closed": true
-      },
-      {
        "type": "image",
        "position": {
         "x": 1048,
@@ -6557,32 +6531,6 @@
         {
          "x": 0,
          "y": 720
-        }
-       ],
-       "closed": true
-      },
-      {
-       "type": "vector",
-       "shape": "polygon",
-       "fill": {
-        "color": "#FFFFFF"
-       },
-       "points": [
-        {
-         "x": 1038,
-         "y": 29
-        },
-        {
-         "x": 1210,
-         "y": 29
-        },
-        {
-         "x": 1210,
-         "y": 90
-        },
-        {
-         "x": 1038,
-         "y": 90
         }
        ],
        "closed": true

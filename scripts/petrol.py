@@ -56,10 +56,8 @@ def comp(cid, description, elements):
 
 
 def frame(bg=WHITE, dark=False):
-    """Hintergrund, Logo-Feld oben rechts (auf dunklem Grund mit weißer Fläche), Seitenzahl unten rechts."""
+    """Hintergrund, Logo-Feld oben rechts, Seitenzahl unten rechts. Auf dunklem Grund gehört eine Negativ-Version des Logos ins Feld."""
     els = [rect(0, 0, W, H, bg)]
-    if dark:
-        els.append(rect(1038, 29, 172, 61, WHITE))
     els.append(image(1048, 36, 152, 47, BLANK, "logo"))
     return [comp("rahmen", "Hintergrund und Logo-Feld oben rechts (Bildadresse des Logos).", els),
             comp("seite", "Seitenzahl unten rechts.", [text(1150, 660, 52, 22, "02", 17, MINT if dark else BODY, False, "seitenzahl", "right", max_length=3)])]
