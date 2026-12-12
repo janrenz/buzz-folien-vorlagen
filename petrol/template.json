@@ -2259,7 +2259,7 @@
        ],
        "decorative": false,
        "name": "schritt_1_text",
-       "max_length": 65
+       "max_length": 70
       },
       {
        "type": "text",
@@ -2376,7 +2376,7 @@
        ],
        "decorative": false,
        "name": "schritt_2_text",
-       "max_length": 65
+       "max_length": 70
       },
       {
        "type": "text",
@@ -2493,7 +2493,7 @@
        ],
        "decorative": false,
        "name": "schritt_3_text",
-       "max_length": 65
+       "max_length": 70
       },
       {
        "type": "text",
@@ -2610,7 +2610,7 @@
        ],
        "decorative": false,
        "name": "schritt_4_text",
-       "max_length": 65
+       "max_length": 70
       },
       {
        "type": "vector",
@@ -4410,7 +4410,7 @@
        ],
        "decorative": false,
        "name": "box_text",
-       "max_length": 80
+       "max_length": 90
       },
       {
        "type": "text",
@@ -5023,7 +5023,7 @@
        ],
        "decorative": false,
        "name": "box_text",
-       "max_length": 80
+       "max_length": 90
       },
       {
        "type": "text",

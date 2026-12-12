@@ -123,7 +123,7 @@ for i in range(4):
     xx = X + i * 287
     steps += [text(xx, 267, 260, 61, f"0{i + 1}", 49, TEAL, True, f"schritt_{i + 1}_nummer", lh=1.0, max_length=4),
               text(xx, 341, 264, 40, f"Schritt {i + 1}", 29, INK, True, f"schritt_{i + 1}_titel", max_length=18),
-              text(xx, 394, 266, 108, "Kurze Beschreibung in drei Zeilen", 24, BODY, False, f"schritt_{i + 1}_text", lh=1.2, max_length=65)]
+              text(xx, 394, 266, 108, "Kurze Beschreibung in drei Zeilen", 24, BODY, False, f"schritt_{i + 1}_text", lh=1.2, max_length=70)]
 L.append({"id": "vier_schritte", "description": "Vier Schritte nebeneinander mit großer Teal-Nummer, Überschrift und Text; darunter eine Mint-Hinweisbox mit fetter Zeile und Zusatz.", "components": frame() + [
     comp("inhalt", "Überzeile, Titel, Einleitung, vier Schritte, Hinweisbox.", head("ÜBERZEILE", "Folientitel") + [
         text(X, 170, CW, 38, "Ein Satz Einleitung.", 25, BODY, False, "einleitung", max_length=100)] + steps + [
@@ -159,7 +159,7 @@ def points_box(big, size, maxlen):
     els += [rect(752, 213, 448, 364, MINT_BG),
             text(782, vy, 391, vh, big, size, TEAL, True, "box_wert", lh=1.0, max_length=maxlen),
             text(786, 360, 388, 45, "Box-Überschrift", 29, INK, True, "box_titel", max_length=24),
-            text(786, 428, 382, 110, "Zwei, drei Zeilen zur Einordnung.", 24, BODY, False, "box_text", lh=1.2, max_length=80),
+            text(786, 428, 382, 110, "Zwei, drei Zeilen zur Einordnung.", 24, BODY, False, "box_text", lh=1.2, max_length=90),
             note("Hinweis in einer Zeile.", BODY, False, 22)]
     return els
 
