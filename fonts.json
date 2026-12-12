@@ -161,6 +161,18 @@
     "weight": "400 800",
     "style": "italic"
    }
+  ],
+  "Source Sans 3": [
+   {
+    "file": "_shared/fonts/sans_serif/sourcesans3/SourceSans3[wght].ttf",
+    "weight": "200 900",
+    "style": "normal"
+   },
+   {
+    "file": "_shared/fonts/sans_serif/sourcesans3/SourceSans3-Italic[wght].ttf",
+    "weight": "200 900",
+    "style": "italic"
+   }
   ]
  }
 }

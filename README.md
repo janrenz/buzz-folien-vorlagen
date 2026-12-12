@@ -17,7 +17,7 @@ Vorlagen: `general`, `modern`, `executive`, `fwu`, `petrol`. Eine UDS-Vorlage fo
 [FWU-DE/claude-skills](https://github.com/FWU-DE/claude-skills), `fwu-design`): Rethink Sans, Orange #FE7235, Peach,
 gepunktetes Raster, 14 Layouts. Logo und 75-Jahre-Zeichen in `fwu/static/` sind Marken des FWU.
 
-`petrol/template.json` wird mit `python3 scripts/petrol.py` erzeugt: ruhiges Hochschul-Design mit Arial, Dunkelpetrol,
+`petrol/template.json` wird mit `python3 scripts/petrol.py` erzeugt: ruhiges Hochschul-Design mit Source Sans 3, Dunkelpetrol,
 Teal und Mint, Überzeile in Versalien, 13 Layouts. Die Vorlage enthält kein Logo: Das Bildfeld `logo` oben rechts
 bekommt je Foliensatz die Adresse des eigenen Logos (sonst bleibt es leer).
 
