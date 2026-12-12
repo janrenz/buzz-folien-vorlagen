@@ -222,6 +222,28 @@ L.append({"id": "verbundene_felder", "description": "Dunkle Folie: vier Felder l
     comp("grafik", "Vier überlappende Kreise mit Kurzbezeichnungen und Mitte.", venn + labels),
     comp("inhalt", "Überzeile, Titel, vier Felder, Fazit.", head("ÜBERZEILE", "Folientitel", dark=True) + left + [note("Fazit oder Hinweis in einer Zeile.", AQUA)])]})
 
+# Nabe: Kreis in der Mitte, vier Karten in den Ecken, mit Linien verbunden. Hell.
+def line(x1, y1, x2, y2, color, width=2):
+    return {"type": "vector", "shape": "polygon", "points": [{"x": x1, "y": y1}, {"x": x2, "y": y2}], "closed": False,
+            "stroke": {"color": color, "width": width}}
+
+
+HUB = (640, 385)
+CARDS = [(80, 185), (800, 185), (80, 445), (800, 445)]
+CWID, CHEI = 400, 140
+hub = []
+for x, y in CARDS:
+    ex = x + CWID if x < 640 else x
+    hub.append(line(HUB[0], HUB[1], ex, y + CHEI / 2, TEAL, 2))
+hub += [circle(HUB[0], HUB[1], 196, MINT_BG, 1), circle(HUB[0], HUB[1], 170, TEAL, 1),
+        text(HUB[0] - 80, HUB[1] - 30, 160, 64, "Kern", 23, OFFWHITE, True, "knoten", "center", lh=1.1, max_length=26)]
+for i, (x, y) in enumerate(CARDS):
+    hub += [rect(x, y, CWID, CHEI, MINT_BG), rect(x, y, 6, CHEI, TEAL),
+            text(x + 26, y + 18, CWID - 46, 34, f"Feld {i + 1}", 27, INK, True, f"feld_{i + 1}_titel", max_length=30),
+            text(x + 26, y + 58, CWID - 46, 70, "Ein, zwei Zeilen zu diesem Feld.", 21, BODY, False, f"feld_{i + 1}_text", lh=1.2, max_length=80)]
+L.append({"id": "nabe", "description": "Helle Folie: ein Kern als Teal-Kreis in der Mitte, vier Karten in den Ecken, mit Linien zum Kern verbunden. Für Bausteine, die sich um eine Mitte gruppieren.", "components": frame() + [
+    comp("inhalt", "Überzeile, Titel, Kern, vier Karten, Fazit.", head() + hub + [note("Fazit oder Hinweis in einer Zeile.")])]})
+
 GRAPH = [TEAL, INK, AQUA, BODY, MINT, "#2E8A8C", "#5C7A80", LINE, DARK, "#8FB3AE"]
 TEMPLATE = {
     "id": "petrol",
