@@ -7384,6 +7384,931 @@
      ]
     }
    ]
+  },
+  {
+   "id": "nabe",
+   "description": "Helle Folie: ein Kern als Teal-Kreis in der Mitte, vier Karten in den Ecken, mit Linien zum Kern verbunden. Für Bausteine, die sich um eine Mitte gruppieren.",
+   "components": [
+    {
+     "id": "rahmen",
+     "description": "Hintergrund und Logo-Feld oben rechts (Bildadresse des Logos).",
+     "position": {
+      "x": 0,
+      "y": 0
+     },
+     "elements": [
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#FFFFFF"
+       },
+       "points": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 1280,
+         "y": 0
+        },
+        {
+         "x": 1280,
+         "y": 720
+        },
+        {
+         "x": 0,
+         "y": 720
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "image",
+       "position": {
+        "x": 1048,
+        "y": 36
+       },
+       "size": {
+        "width": 152,
+        "height": 47
+       },
+       "rotation": 0,
+       "data": "/static/blank.png",
+       "fit": "contain",
+       "decorative": false,
+       "is_icon": false,
+       "name": "logo"
+      }
+     ]
+    },
+    {
+     "id": "seite",
+     "description": "Seitenzahl unten rechts.",
+     "position": {
+      "x": 0,
+      "y": 0
+     },
+     "elements": [
+      {
+       "type": "text",
+       "position": {
+        "x": 1150,
+        "y": 660
+       },
+       "size": {
+        "width": 52,
+        "height": 22
+       },
+       "font": {
+        "size": 17,
+        "family": "Source Sans 3",
+        "color": "#364F56",
+        "bold": false,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "right",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "02",
+         "font": {
+          "size": 17,
+          "family": "Source Sans 3",
+          "color": "#364F56",
+          "bold": false,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "seitenzahl",
+       "max_length": 3
+      }
+     ]
+    },
+    {
+     "id": "inhalt",
+     "description": "Überzeile, Titel, Kern, vier Karten, Fazit.",
+     "position": {
+      "x": 0,
+      "y": 0
+     },
+     "elements": [
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 54
+       },
+       "size": {
+        "width": 1120,
+        "height": 25
+       },
+       "font": {
+        "size": 17,
+        "family": "Source Sans 3",
+        "color": "#1B6467",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "ÜBERZEILE",
+         "font": {
+          "size": 17,
+          "family": "Source Sans 3",
+          "color": "#1B6467",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "ueberzeile",
+       "max_length": 40
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 91
+       },
+       "size": {
+        "width": 1120,
+        "height": 70
+       },
+       "font": {
+        "size": 53,
+        "family": "Source Sans 3",
+        "color": "#13262D",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.1
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Folientitel als Aussage",
+         "font": {
+          "size": 53,
+          "family": "Source Sans 3",
+          "color": "#13262D",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.1
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "titel",
+       "max_length": 45,
+       "min_length": 4
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "points": [
+        {
+         "x": 640,
+         "y": 385
+        },
+        {
+         "x": 480,
+         "y": 255.0
+        }
+       ],
+       "closed": false,
+       "stroke": {
+        "color": "#1B6467",
+        "width": 2
+       }
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "points": [
+        {
+         "x": 640,
+         "y": 385
+        },
+        {
+         "x": 800,
+         "y": 255.0
+        }
+       ],
+       "closed": false,
+       "stroke": {
+        "color": "#1B6467",
+        "width": 2
+       }
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "points": [
+        {
+         "x": 640,
+         "y": 385
+        },
+        {
+         "x": 480,
+         "y": 515.0
+        }
+       ],
+       "closed": false,
+       "stroke": {
+        "color": "#1B6467",
+        "width": 2
+       }
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "points": [
+        {
+         "x": 640,
+         "y": 385
+        },
+        {
+         "x": 800,
+         "y": 515.0
+        }
+       ],
+       "closed": false,
+       "stroke": {
+        "color": "#1B6467",
+        "width": 2
+       }
+      },
+      {
+       "type": "vector",
+       "shape": "ellipse",
+       "fill": {
+        "color": "#EDF4F2",
+        "opacity": 1
+       },
+       "points": [
+        {
+         "x": 640,
+         "y": 287.0
+        },
+        {
+         "x": 738.0,
+         "y": 385
+        },
+        {
+         "x": 640,
+         "y": 483.0
+        },
+        {
+         "x": 542.0,
+         "y": 385
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "vector",
+       "shape": "ellipse",
+       "fill": {
+        "color": "#1B6467",
+        "opacity": 1
+       },
+       "points": [
+        {
+         "x": 640,
+         "y": 300.0
+        },
+        {
+         "x": 725.0,
+         "y": 385
+        },
+        {
+         "x": 640,
+         "y": 470.0
+        },
+        {
+         "x": 555.0,
+         "y": 385
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 560,
+        "y": 355
+       },
+       "size": {
+        "width": 160,
+        "height": 64
+       },
+       "font": {
+        "size": 23,
+        "family": "Source Sans 3",
+        "color": "#FFFDFC",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.1
+       },
+       "alignment": {
+        "horizontal": "center",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Kern",
+         "font": {
+          "size": 23,
+          "family": "Source Sans 3",
+          "color": "#FFFDFC",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.1
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "knoten",
+       "max_length": 26
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#EDF4F2"
+       },
+       "points": [
+        {
+         "x": 80,
+         "y": 185
+        },
+        {
+         "x": 480,
+         "y": 185
+        },
+        {
+         "x": 480,
+         "y": 325
+        },
+        {
+         "x": 80,
+         "y": 325
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#1B6467"
+       },
+       "points": [
+        {
+         "x": 80,
+         "y": 185
+        },
+        {
+         "x": 86,
+         "y": 185
+        },
+        {
+         "x": 86,
+         "y": 325
+        },
+        {
+         "x": 80,
+         "y": 325
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 106,
+        "y": 203
+       },
+       "size": {
+        "width": 354,
+        "height": 34
+       },
+       "font": {
+        "size": 27,
+        "family": "Source Sans 3",
+        "color": "#13262D",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 1",
+         "font": {
+          "size": 27,
+          "family": "Source Sans 3",
+          "color": "#13262D",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_1_titel",
+       "max_length": 30
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 106,
+        "y": 243
+       },
+       "size": {
+        "width": 354,
+        "height": 70
+       },
+       "font": {
+        "size": 21,
+        "family": "Source Sans 3",
+        "color": "#364F56",
+        "bold": false,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Ein, zwei Zeilen zu diesem Feld.",
+         "font": {
+          "size": 21,
+          "family": "Source Sans 3",
+          "color": "#364F56",
+          "bold": false,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_1_text",
+       "max_length": 80
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#EDF4F2"
+       },
+       "points": [
+        {
+         "x": 800,
+         "y": 185
+        },
+        {
+         "x": 1200,
+         "y": 185
+        },
+        {
+         "x": 1200,
+         "y": 325
+        },
+        {
+         "x": 800,
+         "y": 325
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#1B6467"
+       },
+       "points": [
+        {
+         "x": 800,
+         "y": 185
+        },
+        {
+         "x": 806,
+         "y": 185
+        },
+        {
+         "x": 806,
+         "y": 325
+        },
+        {
+         "x": 800,
+         "y": 325
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 826,
+        "y": 203
+       },
+       "size": {
+        "width": 354,
+        "height": 34
+       },
+       "font": {
+        "size": 27,
+        "family": "Source Sans 3",
+        "color": "#13262D",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 2",
+         "font": {
+          "size": 27,
+          "family": "Source Sans 3",
+          "color": "#13262D",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_2_titel",
+       "max_length": 30
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 826,
+        "y": 243
+       },
+       "size": {
+        "width": 354,
+        "height": 70
+       },
+       "font": {
+        "size": 21,
+        "family": "Source Sans 3",
+        "color": "#364F56",
+        "bold": false,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Ein, zwei Zeilen zu diesem Feld.",
+         "font": {
+          "size": 21,
+          "family": "Source Sans 3",
+          "color": "#364F56",
+          "bold": false,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_2_text",
+       "max_length": 80
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#EDF4F2"
+       },
+       "points": [
+        {
+         "x": 80,
+         "y": 445
+        },
+        {
+         "x": 480,
+         "y": 445
+        },
+        {
+         "x": 480,
+         "y": 585
+        },
+        {
+         "x": 80,
+         "y": 585
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#1B6467"
+       },
+       "points": [
+        {
+         "x": 80,
+         "y": 445
+        },
+        {
+         "x": 86,
+         "y": 445
+        },
+        {
+         "x": 86,
+         "y": 585
+        },
+        {
+         "x": 80,
+         "y": 585
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 106,
+        "y": 463
+       },
+       "size": {
+        "width": 354,
+        "height": 34
+       },
+       "font": {
+        "size": 27,
+        "family": "Source Sans 3",
+        "color": "#13262D",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 3",
+         "font": {
+          "size": 27,
+          "family": "Source Sans 3",
+          "color": "#13262D",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_3_titel",
+       "max_length": 30
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 106,
+        "y": 503
+       },
+       "size": {
+        "width": 354,
+        "height": 70
+       },
+       "font": {
+        "size": 21,
+        "family": "Source Sans 3",
+        "color": "#364F56",
+        "bold": false,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Ein, zwei Zeilen zu diesem Feld.",
+         "font": {
+          "size": 21,
+          "family": "Source Sans 3",
+          "color": "#364F56",
+          "bold": false,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_3_text",
+       "max_length": 80
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#EDF4F2"
+       },
+       "points": [
+        {
+         "x": 800,
+         "y": 445
+        },
+        {
+         "x": 1200,
+         "y": 445
+        },
+        {
+         "x": 1200,
+         "y": 585
+        },
+        {
+         "x": 800,
+         "y": 585
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#1B6467"
+       },
+       "points": [
+        {
+         "x": 800,
+         "y": 445
+        },
+        {
+         "x": 806,
+         "y": 445
+        },
+        {
+         "x": 806,
+         "y": 585
+        },
+        {
+         "x": 800,
+         "y": 585
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 826,
+        "y": 463
+       },
+       "size": {
+        "width": 354,
+        "height": 34
+       },
+       "font": {
+        "size": 27,
+        "family": "Source Sans 3",
+        "color": "#13262D",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 4",
+         "font": {
+          "size": 27,
+          "family": "Source Sans 3",
+          "color": "#13262D",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_4_titel",
+       "max_length": 30
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 826,
+        "y": 503
+       },
+       "size": {
+        "width": 354,
+        "height": 70
+       },
+       "font": {
+        "size": 21,
+        "family": "Source Sans 3",
+        "color": "#364F56",
+        "bold": false,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Ein, zwei Zeilen zu diesem Feld.",
+         "font": {
+          "size": 21,
+          "family": "Source Sans 3",
+          "color": "#364F56",
+          "bold": false,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_4_text",
+       "max_length": 80
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 615
+       },
+       "size": {
+        "width": 1060,
+        "height": 34
+       },
+       "font": {
+        "size": 23,
+        "family": "Source Sans 3",
+        "color": "#1B6467",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Fazit oder Hinweis in einer Zeile.",
+         "font": {
+          "size": 23,
+          "family": "Source Sans 3",
+          "color": "#1B6467",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "fusszeile",
+       "max_length": 95
+      }
+     ]
+    }
+   ]
   }
  ],
  "fonts": {
