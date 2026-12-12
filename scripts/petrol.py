@@ -200,6 +200,30 @@ L.append({"id": "abschluss", "description": "Abschluss auf Mint: großer Titel, 
         text(662, 417, 540, 115, "Zwei, drei Zeilen Frage oder Angebot.", 25, INK, False, "rechts_text", lh=1.2, max_length=110),
         note("Hinweis in einer Zeile.", BODY, False, 20)])]})
 
+# Verbundene Felder: vier überlappende Kreise rechts, Erläuterungen links, dunkel.
+def circle(cx, cy, d, color, opacity):
+    r = d / 2
+    return {"type": "vector", "shape": "ellipse", "fill": {"color": color, "opacity": opacity},
+            "points": [{"x": cx, "y": cy - r}, {"x": cx + r, "y": cy}, {"x": cx, "y": cy + r}, {"x": cx - r, "y": cy}], "closed": True}
+
+
+CIRC = [(820, 290, TEAL), (990, 290, "#2E8A8C"), (820, 460, "#2E8A8C"), (990, 460, TEAL)]
+venn = [circle(cx, cy, 250, c, 0.55) for cx, cy, c in CIRC] + [circle(905, 375, 124, DARK, 0.9)]
+labels = []
+for i, (cx, cy, _) in enumerate(CIRC):
+    lx = cx - 105 if cx < 900 else cx - 35
+    ly = cy - 62 if cy < 400 else cy + 14
+    labels.append(text(lx, ly, 140, 56, f"Feld {i + 1}", 18, OFFWHITE, True, f"kreis_{i + 1}", "left" if cx < 900 else "right", lh=1.15, max_length=26))
+labels.append(text(850, 356, 110, 44, "Kern", 15, AQUA, True, "mitte", "center", lh=1.15, max_length=24))
+left = []
+for i in range(4):
+    y = 200 + i * 100
+    left += [text(X, y, 520, 30, f"Feld {i + 1}", 23, OFFWHITE, True, f"feld_{i + 1}_titel", max_length=38),
+             text(X, y + 34, 520, 56, "Ein Satz zu diesem Feld.", 19, MINT, False, f"feld_{i + 1}_text", lh=1.2, max_length=80)]
+L.append({"id": "verbundene_felder", "description": "Dunkle Folie: vier Felder links erläutert, rechts als vier ineinandergreifende Kreise mit gemeinsamem Kern in der Mitte. Für Themen, die zusammenhängen statt getrennt zu stehen.", "components": frame(DARK, dark=True) + [
+    comp("grafik", "Vier überlappende Kreise mit Kurzbezeichnungen und Mitte.", venn + labels),
+    comp("inhalt", "Überzeile, Titel, vier Felder, Fazit.", head("ÜBERZEILE", "Folientitel", dark=True) + left + [note("Fazit oder Hinweis in einer Zeile.", AQUA)])]})
+
 GRAPH = [TEAL, INK, AQUA, BODY, MINT, "#2E8A8C", "#5C7A80", LINE, DARK, "#8FB3AE"]
 TEMPLATE = {
     "id": "petrol",

@@ -6522,6 +6522,920 @@
      ]
     }
    ]
+  },
+  {
+   "id": "verbundene_felder",
+   "description": "Dunkle Folie: vier Felder links erläutert, rechts als vier ineinandergreifende Kreise mit gemeinsamem Kern in der Mitte. Für Themen, die zusammenhängen statt getrennt zu stehen.",
+   "components": [
+    {
+     "id": "rahmen",
+     "description": "Hintergrund und Logo-Feld oben rechts (Bildadresse des Logos).",
+     "position": {
+      "x": 0,
+      "y": 0
+     },
+     "elements": [
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#142A30"
+       },
+       "points": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 1280,
+         "y": 0
+        },
+        {
+         "x": 1280,
+         "y": 720
+        },
+        {
+         "x": 0,
+         "y": 720
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "vector",
+       "shape": "polygon",
+       "fill": {
+        "color": "#FFFFFF"
+       },
+       "points": [
+        {
+         "x": 1038,
+         "y": 29
+        },
+        {
+         "x": 1210,
+         "y": 29
+        },
+        {
+         "x": 1210,
+         "y": 90
+        },
+        {
+         "x": 1038,
+         "y": 90
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "image",
+       "position": {
+        "x": 1048,
+        "y": 36
+       },
+       "size": {
+        "width": 152,
+        "height": 47
+       },
+       "rotation": 0,
+       "data": "/static/blank.png",
+       "fit": "contain",
+       "decorative": false,
+       "is_icon": false,
+       "name": "logo"
+      }
+     ]
+    },
+    {
+     "id": "seite",
+     "description": "Seitenzahl unten rechts.",
+     "position": {
+      "x": 0,
+      "y": 0
+     },
+     "elements": [
+      {
+       "type": "text",
+       "position": {
+        "x": 1150,
+        "y": 660
+       },
+       "size": {
+        "width": 52,
+        "height": 22
+       },
+       "font": {
+        "size": 17,
+        "family": "Arial",
+        "color": "#C6DCD9",
+        "bold": false,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "right",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "02",
+         "font": {
+          "size": 17,
+          "family": "Arial",
+          "color": "#C6DCD9",
+          "bold": false,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "seitenzahl",
+       "max_length": 3
+      }
+     ]
+    },
+    {
+     "id": "grafik",
+     "description": "Vier überlappende Kreise mit Kurzbezeichnungen und Mitte.",
+     "position": {
+      "x": 0,
+      "y": 0
+     },
+     "elements": [
+      {
+       "type": "vector",
+       "shape": "ellipse",
+       "fill": {
+        "color": "#1B6467",
+        "opacity": 0.55
+       },
+       "points": [
+        {
+         "x": 820,
+         "y": 165.0
+        },
+        {
+         "x": 945.0,
+         "y": 290
+        },
+        {
+         "x": 820,
+         "y": 415.0
+        },
+        {
+         "x": 695.0,
+         "y": 290
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "vector",
+       "shape": "ellipse",
+       "fill": {
+        "color": "#2E8A8C",
+        "opacity": 0.55
+       },
+       "points": [
+        {
+         "x": 990,
+         "y": 165.0
+        },
+        {
+         "x": 1115.0,
+         "y": 290
+        },
+        {
+         "x": 990,
+         "y": 415.0
+        },
+        {
+         "x": 865.0,
+         "y": 290
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "vector",
+       "shape": "ellipse",
+       "fill": {
+        "color": "#2E8A8C",
+        "opacity": 0.55
+       },
+       "points": [
+        {
+         "x": 820,
+         "y": 335.0
+        },
+        {
+         "x": 945.0,
+         "y": 460
+        },
+        {
+         "x": 820,
+         "y": 585.0
+        },
+        {
+         "x": 695.0,
+         "y": 460
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "vector",
+       "shape": "ellipse",
+       "fill": {
+        "color": "#1B6467",
+        "opacity": 0.55
+       },
+       "points": [
+        {
+         "x": 990,
+         "y": 335.0
+        },
+        {
+         "x": 1115.0,
+         "y": 460
+        },
+        {
+         "x": 990,
+         "y": 585.0
+        },
+        {
+         "x": 865.0,
+         "y": 460
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "vector",
+       "shape": "ellipse",
+       "fill": {
+        "color": "#142A30",
+        "opacity": 0.9
+       },
+       "points": [
+        {
+         "x": 905,
+         "y": 313.0
+        },
+        {
+         "x": 967.0,
+         "y": 375
+        },
+        {
+         "x": 905,
+         "y": 437.0
+        },
+        {
+         "x": 843.0,
+         "y": 375
+        }
+       ],
+       "closed": true
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 715,
+        "y": 228
+       },
+       "size": {
+        "width": 140,
+        "height": 56
+       },
+       "font": {
+        "size": 18,
+        "family": "Arial",
+        "color": "#FFFDFC",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.15
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 1",
+         "font": {
+          "size": 18,
+          "family": "Arial",
+          "color": "#FFFDFC",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.15
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "kreis_1",
+       "max_length": 26
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 955,
+        "y": 228
+       },
+       "size": {
+        "width": 140,
+        "height": 56
+       },
+       "font": {
+        "size": 18,
+        "family": "Arial",
+        "color": "#FFFDFC",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.15
+       },
+       "alignment": {
+        "horizontal": "right",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 2",
+         "font": {
+          "size": 18,
+          "family": "Arial",
+          "color": "#FFFDFC",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.15
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "kreis_2",
+       "max_length": 26
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 715,
+        "y": 474
+       },
+       "size": {
+        "width": 140,
+        "height": 56
+       },
+       "font": {
+        "size": 18,
+        "family": "Arial",
+        "color": "#FFFDFC",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.15
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 3",
+         "font": {
+          "size": 18,
+          "family": "Arial",
+          "color": "#FFFDFC",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.15
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "kreis_3",
+       "max_length": 26
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 955,
+        "y": 474
+       },
+       "size": {
+        "width": 140,
+        "height": 56
+       },
+       "font": {
+        "size": 18,
+        "family": "Arial",
+        "color": "#FFFDFC",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.15
+       },
+       "alignment": {
+        "horizontal": "right",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 4",
+         "font": {
+          "size": 18,
+          "family": "Arial",
+          "color": "#FFFDFC",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.15
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "kreis_4",
+       "max_length": 26
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 850,
+        "y": 356
+       },
+       "size": {
+        "width": 110,
+        "height": 44
+       },
+       "font": {
+        "size": 15,
+        "family": "Arial",
+        "color": "#A1D7D1",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.15
+       },
+       "alignment": {
+        "horizontal": "center",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Kern",
+         "font": {
+          "size": 15,
+          "family": "Arial",
+          "color": "#A1D7D1",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.15
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "mitte",
+       "max_length": 24
+      }
+     ]
+    },
+    {
+     "id": "inhalt",
+     "description": "Überzeile, Titel, vier Felder, Fazit.",
+     "position": {
+      "x": 0,
+      "y": 0
+     },
+     "elements": [
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 54
+       },
+       "size": {
+        "width": 1120,
+        "height": 25
+       },
+       "font": {
+        "size": 17,
+        "family": "Arial",
+        "color": "#A1D7D1",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "ÜBERZEILE",
+         "font": {
+          "size": 17,
+          "family": "Arial",
+          "color": "#A1D7D1",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "ueberzeile",
+       "max_length": 40
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 91
+       },
+       "size": {
+        "width": 1120,
+        "height": 70
+       },
+       "font": {
+        "size": 53,
+        "family": "Arial",
+        "color": "#FFFDFC",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.1
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Folientitel",
+         "font": {
+          "size": 53,
+          "family": "Arial",
+          "color": "#FFFDFC",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.1
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "titel",
+       "max_length": 45,
+       "min_length": 4
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 200
+       },
+       "size": {
+        "width": 520,
+        "height": 30
+       },
+       "font": {
+        "size": 23,
+        "family": "Arial",
+        "color": "#FFFDFC",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 1",
+         "font": {
+          "size": 23,
+          "family": "Arial",
+          "color": "#FFFDFC",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_1_titel",
+       "max_length": 38
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 234
+       },
+       "size": {
+        "width": 520,
+        "height": 56
+       },
+       "font": {
+        "size": 19,
+        "family": "Arial",
+        "color": "#C6DCD9",
+        "bold": false,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Ein Satz zu diesem Feld.",
+         "font": {
+          "size": 19,
+          "family": "Arial",
+          "color": "#C6DCD9",
+          "bold": false,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_1_text",
+       "max_length": 80
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 300
+       },
+       "size": {
+        "width": 520,
+        "height": 30
+       },
+       "font": {
+        "size": 23,
+        "family": "Arial",
+        "color": "#FFFDFC",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 2",
+         "font": {
+          "size": 23,
+          "family": "Arial",
+          "color": "#FFFDFC",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_2_titel",
+       "max_length": 38
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 334
+       },
+       "size": {
+        "width": 520,
+        "height": 56
+       },
+       "font": {
+        "size": 19,
+        "family": "Arial",
+        "color": "#C6DCD9",
+        "bold": false,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Ein Satz zu diesem Feld.",
+         "font": {
+          "size": 19,
+          "family": "Arial",
+          "color": "#C6DCD9",
+          "bold": false,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_2_text",
+       "max_length": 80
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 400
+       },
+       "size": {
+        "width": 520,
+        "height": 30
+       },
+       "font": {
+        "size": 23,
+        "family": "Arial",
+        "color": "#FFFDFC",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 3",
+         "font": {
+          "size": 23,
+          "family": "Arial",
+          "color": "#FFFDFC",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_3_titel",
+       "max_length": 38
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 434
+       },
+       "size": {
+        "width": 520,
+        "height": 56
+       },
+       "font": {
+        "size": 19,
+        "family": "Arial",
+        "color": "#C6DCD9",
+        "bold": false,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Ein Satz zu diesem Feld.",
+         "font": {
+          "size": 19,
+          "family": "Arial",
+          "color": "#C6DCD9",
+          "bold": false,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_3_text",
+       "max_length": 80
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 500
+       },
+       "size": {
+        "width": 520,
+        "height": 30
+       },
+       "font": {
+        "size": 23,
+        "family": "Arial",
+        "color": "#FFFDFC",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Feld 4",
+         "font": {
+          "size": 23,
+          "family": "Arial",
+          "color": "#FFFDFC",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_4_titel",
+       "max_length": 38
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 534
+       },
+       "size": {
+        "width": 520,
+        "height": 56
+       },
+       "font": {
+        "size": 19,
+        "family": "Arial",
+        "color": "#C6DCD9",
+        "bold": false,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Ein Satz zu diesem Feld.",
+         "font": {
+          "size": 19,
+          "family": "Arial",
+          "color": "#C6DCD9",
+          "bold": false,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "feld_4_text",
+       "max_length": 80
+      },
+      {
+       "type": "text",
+       "position": {
+        "x": 80,
+        "y": 615
+       },
+       "size": {
+        "width": 1060,
+        "height": 34
+       },
+       "font": {
+        "size": 23,
+        "family": "Arial",
+        "color": "#A1D7D1",
+        "bold": true,
+        "italic": false,
+        "line_height": 1.2
+       },
+       "alignment": {
+        "horizontal": "left",
+        "vertical": "top"
+       },
+       "runs": [
+        {
+         "text": "Fazit oder Hinweis in einer Zeile.",
+         "font": {
+          "size": 23,
+          "family": "Arial",
+          "color": "#A1D7D1",
+          "bold": true,
+          "italic": false,
+          "line_height": 1.2
+         }
+        }
+       ],
+       "decorative": false,
+       "name": "fusszeile",
+       "max_length": 95
+      }
+     ]
+    }
+   ]
   }
  ],
  "fonts": {},
